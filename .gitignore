@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and uploaded knowledge
+*.db
+chroma_db/
+uploads/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
