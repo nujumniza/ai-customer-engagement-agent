@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 
-DATABASE_URL = "sqlite:///./hani_assistant.db"
+DATABASE_URL = "sqlite:///./customer_engagement.db"
 
 
 engine = create_engine(

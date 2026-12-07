@@ -156,7 +156,7 @@ def generate_answer(state: AgentState):
                 "role": "system",
                 "content": (
                     "You are the customer information assistant for "
-                    "Hani IT Security Solutions. Answer only using the "
+                    "the business. Answer only using the"
                     "supplied company documents. Never invent specifications, "
                     "prices, discounts, warranties, delivery dates or guarantees. "
                     "If evidence is insufficient, say you cannot confirm. "
@@ -208,12 +208,12 @@ def handoff(state: AgentState):
     elif intent == "restricted":
         answer = (
             "I cannot confirm that information without verification "
-            "from the Hani team."
+            "from the business support team."
         )
     else:
         answer = (
             "I couldn't find sufficiently relevant information "
-            "in the approved company documents. The Hani team "
+            "in the approved company documents. The business support team "
             "will need to confirm this."
         )
 

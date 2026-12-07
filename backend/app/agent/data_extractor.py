@@ -35,7 +35,7 @@ def extract_customer_details(
     )
 
     prompt = f"""
-You extract customer information for Hani IT Security Solutions.
+You extract customer information for a business.
 
 Enquiry type: {intent}
 

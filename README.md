@@ -1,10 +1,10 @@
-# Hani AI – Agentic Customer Engagement & Support System
+# AI Customer Engagement & Support Agent
 
 **Independent AI Application Development Portfolio Project**
 
 A prototype AI customer-engagement system demonstrating document-grounded question answering, agentic workflow orchestration, multi-turn conversations, structured information extraction and controlled business actions.
 
-> **Portfolio disclaimer:** This is an independently developed prototype using fictional sample company information for testing. It is not a production deployment and is not an officially approved or deployed Hani IT Security Solutions system.
+> **Portfolio disclaimer:** This is an independently developed AI application prototype designed for general business customer engagement and support. It uses fictional sample company information for testing and is not connected to any live business system.
 
 ## Project Overview
 
@@ -17,19 +17,19 @@ The system uses LangGraph to orchestrate the workflows, a Retrieval-Augmented Ge
 
 ## Technology Stack
 
-| Component | Technology |
-|---|---|
-| Backend API | Python, FastAPI |
-| Request validation | Pydantic |
-| LLM provider | Groq API |
-| Language model | GPT-OSS 120B |
-| Agent orchestration | LangGraph |
-| Embedding model | Sentence Transformers – all-MiniLM-L6-v2 |
-| Vector database | ChromaDB |
-| Document processing | PyPDF, python-docx |
-| Text chunking | LangChain Text Splitters |
-| Relational database | SQLite |
-| ORM | SQLAlchemy |
+| Component           | Technology                               |
+| ------------------- | ---------------------------------------- |
+| Backend API         | Python, FastAPI                          |
+| Request validation  | Pydantic                                 |
+| LLM provider        | Groq API                                 |
+| Language model      | GPT-OSS 120B                             |
+| Agent orchestration | LangGraph                                |
+| Embedding model     | Sentence Transformers – all-MiniLM-L6-v2 |
+| Vector database     | ChromaDB                                 |
+| Document processing | PyPDF, python-docx                       |
+| Text chunking       | LangChain Text Splitters                 |
+| Relational database | SQLite                                   |
+| ORM                 | SQLAlchemy                               |
 
 ## Architecture
 
@@ -186,4 +186,3 @@ This project demonstrates practical understanding of:
 - API and database integration.
 - Human confirmation and safe fallback design.
 - AI application security considerations.
-

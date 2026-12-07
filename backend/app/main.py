@@ -30,7 +30,7 @@ app.include_router(agent_router)
 @app.get("/")
 async def root():
     return {
-        "message": "Welcome to Hani AI Website Assistant",
+        "message": "Welcome to AI Customer Engagement Agent",
         "version": settings.app_version,
         "environment": settings.environment,
     }
@@ -40,5 +40,5 @@ async def root():
 async def health_check():
     return {
         "status": "healthy",
-        "service": "hani-ai-backend",
+        "service": "ai-customer-engagement-backend",
     }

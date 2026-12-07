@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    app_name: str = "Hani AI Website Assistant"
+    app_name: str = "AI Customer Engagement Agent"
     app_version: str = "0.1.0"
     environment: str = "development"
 

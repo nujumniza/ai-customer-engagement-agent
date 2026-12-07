@@ -15,7 +15,7 @@ from app.config import settings
 
 
 CHROMA_PATH = "./chroma_db"
-COLLECTION_NAME = "hani_company_knowledge"
+COLLECTION_NAME = "business_knowledge"
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 
 
